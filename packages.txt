@@ -1,0 +1,11 @@
+总结一下当前环境的兼容版本组合：
+包
+版本
+langchain
+0.1.12
+langchain-core
+0.1.32
+langchain-community
+0.0.28
+arxiv
+1.4.8
